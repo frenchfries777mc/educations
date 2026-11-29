@@ -2,4 +2,6 @@
 (function(){
 'use strict';
 try{ if(!window.FFPresence){ var ps=document.createElement('script'); ps.src='https://frenchfries777.com/games/ff-presence.js?v=20261126b'; ps.async=true; (document.head||document.documentElement).appendChild(ps); } }catch(e){}
+/* 진도 올리기(edu-progress.js): 진도가 있는 앱 화면에서만 불러와요 */
+try{ if(!window.FFEduProgress&&/\/(balance|proverb|speedcode|planetsearch|timeline|make)\//i.test(location.pathname)){ var cs=document.currentScript, pe=document.createElement('script'); pe.src=(cs&&cs.src?cs.src.replace(/ping\.js[^\/]*$/,''):'../')+'edu-progress.js'; pe.async=true; (document.head||document.documentElement).appendChild(pe); } }catch(e){}
 })();
