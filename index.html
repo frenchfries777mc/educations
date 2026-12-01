@@ -506,7 +506,13 @@ var P=[['행성 탐사','planetsearch/','g5','행성에서 데이터를 모아 �
  ['평형 설계실','balance/','g5','힘의 화살표를 그려 평형을 맞추는 중1 과학','평형 설계실 balance blueprint 과학 힘 평형 중학교 1학년 무게 탄성력 마찰 부력']];
 var G=[['Stickseum','/games/stickseum/','g1','친구들과 실시간으로 붙는 스틱맨 난투','stickseum 스틱맨 난투 액션'],
  ['Crown Envoy','/games/crownenvoy/','g2','외교와 전쟁으로 제국을 키우는 턴제 전략','crown envoy 외교 전쟁 전략'],
- ['Beaconfall','/games/beaconfall/','g3','외계 행성에서 살아남아 탈출하는 생존 제작','beaconfall 생존 제작 픽셀']];
+ ['Beaconfall','/games/beaconfall/','g3','외계 행성에서 살아남아 탈출하는 생존 제작','beaconfall 생존 제작 픽셀'],
+ ['Isleport','/games/isleport/','g3','섬을 가꾸고 배로 교역하는 섬 경영','isleport 섬 경영 교역 타이쿤 픽셀'],
+ ['Vowkeep','/games/vowkeep/','g3','기사 넷이 서약을 지키러 던전으로 내려가는 협동 액션','vowkeep 기사 던전 협동 액션 픽셀'],
+ ['Dummy Party','/games/dummyparty/','g3','마네킹들이 벌이는 병맛 미니게임 파티','dummy party 마네킹 미니게임 파티 병맛'],
+ ['Gatecrash','/games/gatecrash/','g3','건물과 공항을 달려 먼저 도착하는 옆면 픽셀 레이스','gatecrash 레이스 달리기 픽셀 옆면'],
+ ['Tumble Crown','/games/prototypes/tumblecrown/','g3','깃발을 두고 부딪히는 기사 대전','tumble crown 깃발 기사 팀 대전'],
+ ['SeumArena','/seumarena/site/','g3','스틱맨 팀 난투 아레나','seumarena 세움 아레나 스틱맨 아레나 난투 팀']];
 var sel=-1, T=(window.SI18N&&SI18N.T)||function(x){ return x; };
 function esc(t){ return String(t).replace(/[&<>"]/g,function(c){ return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]; }); }
 function mark(t,q){ var e=esc(t); if(!q) return e; var r=esc(q).replace(/[.*+?^${}()|[\]\\]/g,'\\$&'); try{ return e.replace(new RegExp(r,'gi'),function(x){ return '<mark>'+x+'</mark>'; }); }catch(_){ return e; } }
