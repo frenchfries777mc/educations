@@ -512,7 +512,7 @@ var G=[['Stickseum','/games/stickseum/','g1','친구들과 실시간으로 붙�
  ['Dummy Party','/games/dummyparty/','g3','마네킹들이 벌이는 병맛 미니게임 파티','dummy party 마네킹 미니게임 파티 병맛'],
  ['Gatecrash','/games/gatecrash/','g3','건물과 공항을 달려 먼저 도착하는 옆면 픽셀 레이스','gatecrash 레이스 달리기 픽셀 옆면'],
  ['Tumble Crown','/games/prototypes/tumblecrown/','g3','깃발을 두고 부딪히는 기사 대전','tumble crown 깃발 기사 팀 대전'],
- ['SeumArena','/seumarena/site/','g3','스틱맨 팀 난투 아레나','seumarena 세움 아레나 스틱맨 아레나 난투 팀']];
+ ['SeumArena','/seumarena/site/','g3','스틱맨 팀 난투 아레나','seumarena 세움아레나 스틱맨 아레나 난투 팀']];
 var sel=-1, T=(window.SI18N&&SI18N.T)||function(x){ return x; };
 function esc(t){ return String(t).replace(/[&<>"]/g,function(c){ return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]; }); }
 function mark(t,q){ var e=esc(t); if(!q) return e; var r=esc(q).replace(/[.*+?^${}()|[\]\\]/g,'\\$&'); try{ return e.replace(new RegExp(r,'gi'),function(x){ return '<mark>'+x+'</mark>'; }); }catch(_){ return e; } }
