@@ -680,7 +680,7 @@ html[data-ff-theme] .item .btn:not([disabled]) .price{color:var(--bg)!important;
 (() => {
 "use strict";
 /* ---------- language: shared Frenchfries777 setting, else the browser language ---------- */
-const LANGS = ["ko", "en", "fr", "de", "es", "ja", "zh", "pt", "ru", "tr", "it", "pl", "ar", "nw", "gk"], LIDX = { en: 0, fr: 1, de: 2, es: 3, ja: 4, zh: 5, pt: 6, ru: 7, tr: 8, it: 9, pl: 10, ar: 11, nw: 12, gk: 13 };
+const LANGS = ["ko", "en", "fr", "de", "es", "ja", "pt", "ru", "tr", "it", "pl", "ar", "nw", "gk"], LIDX = { en: 0, fr: 1, de: 2, es: 3, ja: 4, zh: 5, pt: 6, ru: 7, tr: 8, it: 9, pl: 10, ar: 11, nw: 12, gk: 13 };
 const lang = (() => {
   let v = null; try { v = localStorage.getItem("arenaClashLang"); } catch (e) {}
   if (LANGS.includes(v)) return v;
